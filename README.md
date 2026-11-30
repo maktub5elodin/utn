@@ -14,7 +14,7 @@ Escritas en Markdown, en español, con diagramas ASCII. Algunos documentos (corr
 |---|---|---|---|
 | [`analisis_matematico_i/`](analisis_matematico_i/) | Análisis Matemático I | 2do parcial rendido: los 5 ejercicios resueltos y justificados, con figuras y PDF | 29/nov/2026 |
 | [`ayga/`](ayga/) | Álgebra y Geometría Analítica | 2do parcial: los 8 parciales del campus resueltos por tema, cada tema con su teoría desde cero | 29/nov/2026 |
-| [`fisica_i/`](fisica_i/) | Física I | Hoja de fórmulas, cap. 8 (cantidad de movimiento, impulso, choques); 2do parcial con la notación de la hoja | 23/nov/2026 |
+| [`fisica_i/`](fisica_i/) | Física I | 2do parcial: práctica a medida, 8 ejercicios (choque con resorte, rígido, MAS, hidrostática) con la teoría necesaria | 29/nov/2026 |
 | [`fundamentos_informatica/`](fundamentos_informatica/) | Fundamentos de Informática | 2do parcial: programa en C++98, casos de prueba y archivo de entrega | 09/nov/2026 |
 | [`quimica_general/`](quimica_general/) | Química General | Hoja de fórmulas: referencia del Chang al pie | 09/nov/2026 |
 | [`ingenieria_y_sociedad/`](ingenieria_y_sociedad/) | Ingeniería y Sociedad | Mapa conceptual interactivo de Arocena (CTS) | 10/jun/2026 |
