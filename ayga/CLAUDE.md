@@ -5,8 +5,7 @@
 intro + Unidad I.
 
 Estructura: `tp7/` (TP7 ej. 1 b, pipeline a PDF), `interactivos/` (HTML de rotación 2D/3D),
-`material_catedra/` (PDFs de la cátedra, locales), `1er_parcial/`, `2do_parcial/` (fuentes del campus, sin trabajar todavía;
-el rendido fue el `1246`).
+`material_catedra/` (PDFs de la cátedra, locales), `1er_parcial/`, `2do_parcial/`.
 
 **1er parcial** (Parte A, Unidades I–V):
 - `1er_parcial/fuentes/` (local, no versionado): los 7 modelos del campus renombrados por fecha
@@ -19,6 +18,16 @@ el rendido fue el `1246`).
   Los enunciados se cotejan con la imagen de la página, no con `pdftotext` (corrió una `t` de traspuesta).
 - Pendiente, si se pide: `1er_parcial/por_tema/`, generado con un script que lea esas marcas
   (como `fisica_i/2do_parcial/integrador/`).
+
+**2do parcial** (Parte B, Unidades VI–IX: transformaciones lineales, autovalores, cónicas, cuádricas, complejos):
+- `2do_parcial/fuentes/` (local, no versionado): los 7 modelos del campus renombrados por fecha y el rendido,
+  `2026_parcial_rendido_1246.pdf` (sin fecha en el PDF). Nombres originales del campus en la tabla de la introducción.
+- `2do_parcial/por_tema/`: un PDF **por tema** (no por parcial: los 5 ejercicios son siempre los mismos 5 temas),
+  porque el usuario llegó sin saber los temas. Cada tema: «Lo que hay que saber» desde cero → todos los ejercicios
+  del tema (el del rendido, R, primero; P1–P7 cronológicos; Tema 2 del P2 abreviado) → apéndice A (fórmulas) y
+  B (resultados por parcial). Códigos de ejercicio `P3 · Ej. 2`. `figuras.py`: cónicas, cuádricas y regiones
+  complejas, cada una con assert contra la ecuación del enunciado; superficies rasterizadas (si no, xelatex se queda
+  sin memoria). Las respuestas del P7 coinciden con las que trae el PDF de la cátedra.
 
 ## Fuentes
 
