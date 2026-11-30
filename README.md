@@ -12,7 +12,7 @@ Escritas en Markdown, en español, con diagramas ASCII. Algunos documentos (corr
 
 | Carpeta | Materia | Último trabajo | Última edición |
 |---|---|---|---|
-| [`analisis_matematico_i/`](analisis_matematico_i/) | Análisis Matemático I | Modelo de 2do parcial resuelto y explicado desde cero, con figuras y PDF | 27/nov/2026 |
+| [`analisis_matematico_i/`](analisis_matematico_i/) | Análisis Matemático I | 2do parcial rendido: los 5 ejercicios resueltos y justificados, con figuras y PDF | 29/nov/2026 |
 | [`ayga/`](ayga/) | Álgebra y Geometría Analítica | 1er parcial: los 7 modelos del campus resueltos por parcial, con figuras 3D (el rendido repitió uno) | 25/nov/2026 |
 | [`fisica_i/`](fisica_i/) | Física I | Hoja de fórmulas, cap. 8 (cantidad de movimiento, impulso, choques); 2do parcial con la notación de la hoja | 23/nov/2026 |
 | [`fundamentos_informatica/`](fundamentos_informatica/) | Fundamentos de Informática | 2do parcial: programa en C++98, casos de prueba y archivo de entrega | 09/nov/2026 |

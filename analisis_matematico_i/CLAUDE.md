@@ -7,12 +7,19 @@
 
 **2do parcial** (Taylor, integrales, ecuaciones diferenciales, integral definida, series):
 - `2do_parcial/fuentes/` (local, no versionado): 10 fotos del apunte de la clase de repaso con el modelo
-  de examen, renombradas `ejN_tema[_hojaM].jpeg`, y el resumen de alumno del 2do parcial.
+  de examen, renombradas `ejN_tema[_hojaM].jpeg`, el resumen de alumno del 2do parcial y
+  `practica_2do_parcial_2026.pdf` (práctica de la cátedra, F. Cavallaro, 1 hoja, 5 ejercicios) y
+  `modelo_impreso_20261128.jpeg` (foto de otro parcial modelo impreso, sin encabezado, 5 ejercicios) y
+  `repaso_2do_parcial_20261107.pdf` (hoja de la clase de repaso del 7/nov, F. Cavallaro, 5 ejercicios).
+  Estos tres últimos todavía no tienen resolución.
 - `2do_parcial/modelo/`: `Modelo_2do_Parcial.md` → `make` → PDF de estudio. Los 7 ejercicios en orden de
   cronograma (no el de las hojas), cada uno en dos páginas: lo que hay que saber → resolución → respuesta →
   figura → «si cambian los datos» → «Ojo» (errores del apunte incluidos). Hoja de fórmulas al final.
   `figuras.py` comprueba cada resultado con assert. El segundo miembro del Ej. 4 ($\tfrac{3}{2}x^2$) se
   reconstruyó de la derivada que figura en el apunte.
+- `2do_parcial/examen/`: `Resolucion_2do_Parcial.md` → `make` → PDF con la resolución del parcial rendido el
+  29/nov/2026 (consignas en `fuentes/examen_consignas_20261129.jpg`). Mismo formato que `modelo/`, sin «lo que hay
+  que saber» ni hoja de fórmulas. En el Ej. 2 la recta tangente vino escrita «$y = -2 + 1$»: se tomó $y = -2x + 1$.
 
 ## Fuentes
 
