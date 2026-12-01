@@ -5,6 +5,19 @@
 4 unidades documentadas + `1er_parcial/` (correcciones del parcial rendido el 17/oct/2026, PDF con `pipeline_pdf/`)
 + `2do_parcial/`.
 
+**Recuperatorio del 1er parcial: sábado 5/dic/2026** (el usuario; el cronograma decía 14/dic).
+`1er_parcial/por_tema/`: `Parciales_1er_Parcial.md` → `make` → PDF, formato de `feedback_flujo_examenes_utn` y
+`ayga/2do_parcial/por_tema/`. Códigos R (rendido 17/oct), E1–E8 (modelos), T1/T2 (2023; T2 abreviado). 8 temas en
+orden de cronograma: 1 Límites, 2 Asíntotas, 3 Bolzano, 4 Continuidad/derivabilidad en un punto, 5 Recta tangente,
+6 Rolle/Lagrange, 7 Estudio de funciones, 8 Optimización; marcas `<!-- temas: LIM|ASI|BOL|CONT|TAN|ROL|EST|OPT -->`
+por ejercicio; `temas.py` las lee, comprueba la tabla de la introducción y arma el gráfico del apéndice B. Completo
+(30/nov–1/dic): 8 temas, 57 ejercicios, 49 figuras con assert, apéndices A (fórmulas), B (frecuencia), C (resultados).
+Única discrepancia con la cátedra: E6 · Ej. 2, la clave dice π/2 donde va π/12.
+`por_tema/prioritarios/`: versión corta (temas 4, 5, 7 y 8 + fórmulas + resultados) con plan de estudio día por día;
+sin contenido propio salvo `intro.md`: `extraer.py` arma el .md en `.build/` desde el completo (L'Hôpital se movió al
+Tema 4 para que la versión corta no dependa del 6). Compilar primero el completo (figuras). `pdftotext` pierde raíces (E1 · Ej. 3 es $2x^2/\sqrt{x^2-1}$):
+leer los enunciados en imagen.
+
 **2do parcial** (Taylor, integrales, ecuaciones diferenciales, integral definida, series):
 - `2do_parcial/fuentes/` (local, no versionado): 10 fotos del apunte de la clase de repaso con el modelo
   de examen, renombradas `ejN_tema[_hojaM].jpeg`, el resumen de alumno del 2do parcial y
@@ -26,8 +39,13 @@
 Todo local, no versionado; nombres en minúscula con guion bajo.
 - `material_catedra/`: `cronograma_2026.pdf` (schedule), `apunte_funciones_cavallaro.pdf` (Ing. F. Cavallaro),
   `definiciones_y_teoremas.pdf`, `formulas.pdf`, `series_numericas_cafferata.pdf` (S. Cafferata Ferri, edUTecNe, §8.2).
-- `1er_parcial/fuentes/`: `modelo_ejemplo_3.pdf` (el «1° parcial - Ejemplo 3» de la cátedra) y
-  `resumen_1er_parcial_martin_y_herrera.pdf` (resumen de alumno); el del 2do parcial está en `2do_parcial/fuentes/`.
+- `1er_parcial/fuentes/`: `modelo_ejemplo_1.pdf` … `modelo_ejemplo_8.pdf` (los «1ºparcial - Ejemplo N» del campus,
+  con respuestas; el 6, el 7 y el 8 no traen el número en el encabezado), `2023-08-07_k1021_parcial_tema{1,2}.pdf`
+  (T2 = T1 con otros datos) y `resumen_1er_parcial_martin_y_herrera.pdf` (resumen de alumno). El rendido del 17/oct
+  = Ejemplo 3 salvo el Ej. 2. Resueltos: solo el Ejemplo 3 / rendido (`resoluciones/`, `Correcciones_1er_Parcial.md`).
+- `2do_parcial/fuentes/` (además de lo listado arriba): `modelo_ejemplo_1.pdf` … `modelo_ejemplo_7.pdf` (campus) y
+  `2016-11-08_o1021_…`, `2017-11-16_k1024_…`, `2017-11-18_k1026_parcial_resolucion_van_os.pdf` (escaneos con la
+  resolución manuscrita de B. van Os). Ninguno resuelto.
 
 ## Convenciones específicas — correcciones del 1er parcial (`1er_parcial/`)
 
