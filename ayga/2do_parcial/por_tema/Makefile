@@ -15,6 +15,3 @@ FIG_NAMES  := fig_conicas_elementos fig_r_e3 fig_cuadricas_galeria fig_r_e4 \
 SOURCE_DATE_EPOCH := 1795921200
 
 include ../../../pipeline_pdf/comun.mk
-
-# Filtro propio (marcadores del outline con fórmulas en Unicode).
-$(TEX): marcadores.lua

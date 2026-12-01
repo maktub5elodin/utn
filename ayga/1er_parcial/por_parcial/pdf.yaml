@@ -13,4 +13,4 @@ variables:
 toc-depth: 1
 
 # Fórmulas de los títulos (ℝ⁴, 4 × 4…) legibles en el outline del PDF.
-filters: [marcadores.lua]
+filters: [../../../pipeline_pdf/filtros/marcadores.lua]
