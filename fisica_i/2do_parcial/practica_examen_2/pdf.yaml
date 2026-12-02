@@ -1,0 +1,10 @@
+# Variables propias de este documento. La configuración común de pandoc está
+# en pipeline_pdf/base.yaml (ver pipeline_pdf/comun.mk).
+
+variables:
+  title-meta: "Práctica a medida para el 2do parcial de Física I — segunda versión"
+  subtitle: "Física I — choque con resorte, rodadura sin resbalar, MAS e hidrostática: dos ejercicios por tema, pensados para entender la lógica"
+  date: "1 de diciembre de 2026"
+
+# Índice corto: solo los ejercicios y la hoja de fórmulas.
+toc-depth: 1
