@@ -13,7 +13,7 @@ Escritas en Markdown, en español, con diagramas ASCII. Algunos documentos (corr
 | Carpeta | Materia | Último trabajo | Última edición |
 |---|---|---|---|
 | [`analisis_matematico_i/`](analisis_matematico_i/) | Análisis Matemático I | Recuperatorio del 1er parcial: los 10 modelos resueltos por tema (8 temas, 57 ejercicios) con figuras y PDF, más una versión corta con plan de estudio | 01/dic/2026 |
-| [`ayga/`](ayga/) | Álgebra y Geometría Analítica | 2do parcial: los 8 parciales del campus resueltos por tema, cada tema con su teoría desde cero | 29/nov/2026 |
+| [`ayga/`](ayga/) | Álgebra y Geometría Analítica | 1er parcial por tema: los 7 parciales del campus en 6 temas, cada uno con su teoría desde cero | 03/dic/2026 |
 | [`fisica_i/`](fisica_i/) | Física I | 2do parcial: segunda práctica a medida con la información nueva del examen (integrador 20, 21, 48 y 49), con preguntas guía | 01/dic/2026 |
 | [`fundamentos_informatica/`](fundamentos_informatica/) | Fundamentos de Informática | 2do parcial: programa en C++98, casos de prueba y archivo de entrega | 09/nov/2026 |
 | [`quimica_general/`](quimica_general/) | Química General | Hoja de fórmulas: referencia del Chang al pie | 09/nov/2026 |

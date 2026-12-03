@@ -16,8 +16,13 @@ Estructura: `tp7/` (TP7 ej. 1 b, pipeline a PDF), `interactivos/` (HTML de rotac
   `vista_auto` y cada figura verificada con assert), apéndices: herramientas, frecuencia, resultados.
   Cada ejercicio del Tema 1 lleva `<!-- temas: COD … -->`; `temas.py` (códigos en `TEMAS`) arma la tabla y el gráfico.
   Los enunciados se cotejan con la imagen de la página, no con `pdftotext` (corrió una `t` de traspuesta).
-- Pendiente, si se pide: `1er_parcial/por_tema/`, generado con un script que lea esas marcas
-  (como `fisica_i/2do_parcial/integrador/`).
+- `1er_parcial/por_tema/` (03/dic/2026): los 35 ejercicios en **6 temas** (rectas y distancias; planos;
+  haz y proyección; determinantes, rango y sistemas; LI, bases y coordenadas; subespacios), cada uno con
+  «Lo que hay que saber» desde cero → ejercicios cronológicos (el P1 primero, marcado como el rendido) con su
+  Tema 2 del examen abreviado al final → apéndice A (fórmulas) y B (resultados con el tema de cada uno).
+  El `.md` lo **genera** `armar_por_tema.py`: extrae los ejercicios y apéndices del por parcial y la teoría de
+  `teoria.md` (no editar el `.md` a mano; corregir el origen y correr `make`). Ubicación de cada ejercicio en
+  `TEMAS_DOC`; se detiene si alguno queda sin ubicar o no toca el tema donde está. Usa las figuras de `por_parcial/`.
 
 **2do parcial** (Parte B, Unidades VI–IX: transformaciones lineales, autovalores, cónicas, cuádricas, complejos):
 - `2do_parcial/fuentes/` (local, no versionado): los 7 modelos del campus renombrados por fecha y el rendido,
