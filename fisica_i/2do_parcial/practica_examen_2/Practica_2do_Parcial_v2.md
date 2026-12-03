@@ -1,18 +1,13 @@
 # Práctica a medida para el 2do parcial de Física I — segunda versión
 
-Ocho ejercicios, **dos por tema**, con el mismo formato que la primera práctica (carpeta `practica_examen/`), pero armados con la información nueva de la cátedra. La dificultad es la de los modelos y no se les agrega nada. Lo nuevo es la sección **«Cómo pensarlo»**: antes de cada resolución, una cadena de preguntas que lleva del enunciado al planteo. La idea es que, frente a un ejercicio con otros datos, sepas qué preguntarte primero.
+Ocho ejercicios, **dos por tema**, con el mismo formato que la primera práctica (carpeta `practica_examen/`), pero centrados en ejercicios puntuales del integrador. La dificultad es la de los modelos y no se les agrega nada. Lo nuevo es la sección **«Cómo pensarlo»**: antes de cada resolución, una cadena de preguntas que lleva del enunciado al planteo. La idea es que, frente a un ejercicio con otros datos, sepas qué preguntarte primero.
 
-**Lo que se sabe del examen:**
-
-| Tema | Información | Ejercicios de esta práctica |
+| Tema | En qué se basa | Ejercicios de esta práctica |
 |------|------------------|-----------|
-| Choque con resorte | la profesora contó uno: una partícula choca en forma plástica contra un bloque que comprime un resorte; se pide hasta la máxima compresión, no lo que pasa cuando el resorte vuelve | 1 (es el de Vella R1, integrador 6), 2 (el mismo, al revés) |
-| Cuerpo rígido | el **integrador 21** estaría en el parcial; ese ejercicio usa el resultado del **20** | 3 (integrador 21, deducido desde cero), 4 (integrador 20 con la condición del 21) |
-| MAS | sin información nueva | 5, 6 |
-| Hidrostática | la profesora habló del tema; el **integrador 48** y el **49** estarían en el parcial | 7 (integrador 48), 8 (integrador 49) |
-
-> [!NOTE]
-> Un compañero que tuvo **otro ayudante** cuenta que le pasaron un ejercicio más de rígido, «lo mismo de siempre», y que en su examen **no hubo MAS**. No está confirmado para tu comisión: los ejercicios 5 y 6 quedan, por las dudas.
+| Choque con resorte | una partícula choca en forma plástica contra un bloque que comprime un resorte; se sigue hasta la máxima compresión | 1 (es el de Vella R1, integrador 6), 2 (el mismo, al revés) |
+| Cuerpo rígido | **integrador 21**, que usa el resultado del **20** | 3 (integrador 21, deducido desde cero), 4 (integrador 20 con la condición del 21) |
+| MAS | modelos del integrador | 5, 6 |
+| Hidrostática | **integrador 48** y **49** | 7 (integrador 48), 8 (integrador 49) |
 
 | Ej. | Qué se pide | Respuesta |
 |--|-----------|-------------|
@@ -29,9 +24,6 @@ Se usa $g = 10\ \text{m/s}^2$ y la notación del curso, con el término del Sear
 
 Colores: ${\color{RoyalBlue}\text{azul}}$, resultado intermedio; ${\color{ForestGreen}\boxed{\text{verde en recuadro}}}$, resultado final.
 
-> [!NOTE]
-> Conviene leer el enunciado, responder las preguntas de «Cómo pensarlo» **sin mirar las respuestas** y recién después intentar la cuenta.
-
 <!-- salto-pagina -->
 
 ## Ejercicio 1 — Partícula que se incrusta en un bloque apoyado en un resorte
@@ -44,7 +36,7 @@ Colores: ${\color{RoyalBlue}\text{azul}}$, resultado intermedio; ${\color{Forest
 
 ![](figuras/ej1_choque_resorte.png)
 
-Es el ejercicio de Vella tomado dos veces (integrador, ej. 6), que coincide con el que contó la profesora; los incisos a) y b) son pasos intermedios agregados para ordenar el razonamiento.
+Es el ejercicio de Vella tomado dos veces (integrador, ej. 6); los incisos a) y b) son pasos intermedios agregados para ordenar el razonamiento.
 
 ### Lo que hay que saber
 
@@ -744,6 +736,6 @@ Un cuarto niño la hundiría.
 
 ---
 
-**Fuentes:** `../integrador/Integrador_2do_Parcial.md` (ej. 4, 6, 20, 21, 34–39, 48 y 49: parciales de Vella Z1054); `../practica_examen/Practica_2do_Parcial.md` (formato y teoría de la primera práctica); `../../Programa- Bibliografia.pdf`; Sears, Zemansky, Young y Freedman, *Física universitaria*, vol. 1, 11.ª ed. (caps. 8, 10, 13 y 14). Información del examen: lo que contó la profesora y lo que le dijeron a un compañero de otro ayudante. Todos los resultados verificados con `assert` en `figuras_practica_2.py`.
+**Fuentes:** `../integrador/Integrador_2do_Parcial.md` (ej. 4, 6, 20, 21, 34–39, 48 y 49: parciales de Vella Z1054); `../practica_examen/Practica_2do_Parcial.md` (formato y teoría de la primera práctica); `../../Programa- Bibliografia.pdf`; Sears, Zemansky, Young y Freedman, *Física universitaria*, vol. 1, 11.ª ed. (caps. 8, 10, 13 y 14). Todos los resultados verificados con `assert` en `figuras_practica_2.py`.
 
 <!-- /solo-md -->

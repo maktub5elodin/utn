@@ -1,10 +1,9 @@
 # Guía de Estudio — 1.er Parcial: Ingeniería y Sociedad
 
-> **Base:** archivo ODS del profesor — preguntas redactadas por los propios alumnos.
-> **El examen:** el profesor seleccionará preguntas de este banco para el parcial MC.
+> **Base:** banco de preguntas del curso (multiple choice), redactadas por los propios alumnos.
 > **Cómo usar este archivo:** cubrí la respuesta correcta, elegí tu opción, luego verificá.
 > **✅** = respuesta correcta según referencia de línea del texto original.
-> **Estrategia:** aprendé el CONCEPTO, no solo la respuesta — el profesor puede cambiar el fraseo.
+> **Estrategia:** aprendé el CONCEPTO, no solo la respuesta — el fraseo puede cambiar.
 
 ---
 ## Texto 1 — Ciencia. Noción, Origen, Paradigmas y Encuadre Social (Bitocchi)

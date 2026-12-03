@@ -3,8 +3,8 @@
 **Profesor:** Abud  
 **Fecha del examen:** 12/nov/2026, Temas 16 y 17 (mismo examen) → [examen_2026](examen_2026/examen_2026.md), resuelto y cruzado con este banco · recuperatorio: a confirmar  
 **Modalidad:** multiple choice — las incorrectas restan; las no respondidas valen 0 (mismo régimen que el 1er parcial)  
-**Temario anunciado por Abud:** máquinas y herramientas (transformación de la materia prima, Unidad VII) · marcas, patentes y derecho de autor · mecánica rotacional (todo) · ingeniería de control automático · teoría del engrane · elementos de máquinas (árboles y ejes, entre otros)  
-**Estado:** banco de **121 preguntas reales únicas** — 81 dentro del temario anunciado (bloques RO, MH, SV, CA, EM, TE, PI), 7 "comodines" de parciales recientes (VA) y 33 de 2° parciales viejos fuera del temario (VJ). De ellas, 19 son nuevas del parcial 2026; las otras 21 preguntas de ese examen ya estaban.  
+**Temario del 2do parcial:** máquinas y herramientas (transformación de la materia prima, Unidad VII) · marcas, patentes y derecho de autor · mecánica rotacional (todo) · ingeniería de control automático · teoría del engrane · elementos de máquinas (árboles y ejes, entre otros)  
+**Estado:** banco de **121 preguntas reales únicas** — 81 dentro del temario (bloques RO, MH, SV, CA, EM, TE, PI), 7 "comodines" de parciales recientes (VA) y 33 de 2° parciales viejos fuera del temario (VJ). De ellas, 19 son nuevas del parcial 2026; las otras 21 preguntas de ese examen ya estaban.  
 **Preguntas sugeridas (inventadas, no son de examen):** van en archivo aparte → [preguntas_sugeridas_parcial_2.md](preguntas_sugeridas_parcial_2.md)
 
 ---
@@ -41,7 +41,7 @@
 
 ---
 
-## 1. La ficha de Abud
+## 1. Qué tomaron los exámenes conocidos
 
 ### Qué tomó en cada modelo conocido
 
@@ -63,11 +63,11 @@
 | Informes escritos | — | 1 | 1 | — |
 | **Total** | 30 | 30 | 30 | **40** |
 
-**Lectura:** el temario cambia de un año a otro, pero **dentro de cada tema las preguntas se repiten textuales** (de las cinco de rotacional de 2013, cuatro están idénticas en 2021 y la quinta aparece en su versión espejo). El temario que anunció este año es la unión del modelo 2021 (rotacional + procesos) con el de ≈2018–19 (control + patentes), más engranajes y elementos de máquinas. **El examen de 2026 lo cumplió casi completo** (40 preguntas, todas del temario; patentes no salió). De esas 40, 21 ya estaban en este banco: 13 textuales, 7 con otra redacción y 1 con el sentido invertido. Las redacciones repetidas son las del formulario `F23` y el final `FIN14`, no las del campus 2021. Análisis completo en la sección 5 de [examen_2026](examen_2026/examen_2026.md).
+**Lectura:** el temario cambia de un año a otro, pero **dentro de cada tema las preguntas se repiten textuales** (de las cinco de rotacional de 2013, cuatro están idénticas en 2021 y la quinta aparece en su versión espejo). El temario de este año es la unión del modelo 2021 (rotacional + procesos) con el de ≈2018–19 (control + patentes), más engranajes y elementos de máquinas. **El examen de 2026 lo cumplió casi completo** (40 preguntas, todas del temario; patentes no salió). De esas 40, 21 ya estaban en este banco: 13 textuales, 7 con otra redacción y 1 con el sentido invertido. Las redacciones repetidas son las del formulario `F23` y el final `FIN14`, no las del campus 2021. Análisis completo en la sección 5 de [examen_2026](examen_2026/examen_2026.md).
 
-### Cobertura del banco frente al temario anunciado
+### Cobertura del banco frente al temario
 
-| Tema anunciado | Preguntas reales | Dónde |
+| Tema | Preguntas reales | Dónde |
 |---|---|---|
 | Mecánica rotacional | 18 (13 con clave oficial; 4 de 2026) | Bloque RO |
 | Máquinas y herramientas | 27 (13 con clave oficial; 1 de 2026) | Bloques MH y SV |
@@ -117,7 +117,7 @@ Del encabezado del final Tema 14 (32 preguntas): *"para aprobar este examen debe
 
 ### Bloque RO — Mecánica rotacional
 
-> Fue el 43 % del parcial 2021 y 5 de 40 en 2026. Las 18 preguntas se responden con seis fórmulas del apunte de Abud: `K = ½·I·ω²` · `L = I·ω` · `T_ext = dL/dt` · `P = T·ω = I·ω·α` · `dW = T·dθ` · `ωp = T / (L·sen θ)`.
+> Fue el 43 % del parcial 2021 y 5 de 40 en 2026. Las 18 preguntas se responden con seis fórmulas del apunte del curso: `K = ½·I·ω²` · `L = I·ω` · `T_ext = dL/dt` · `P = T·ω = I·ω·α` · `dW = T·dθ` · `ωp = T / (L·sen θ)`.
 
 ---
 
@@ -773,7 +773,7 @@ Del encabezado del final Tema 14 (32 preguntas): *"para aprobar este examen debe
 - ( ) d. Todas son falsas.
 - ( ) e. Todas son correctas.
 
-> Analogía que da Abud en clase (según la carpeta de otro año): **resorte = inductancia · amortiguador = resistencia · masa = capacitancia**. Las opciones b y c tienen cruzados el amortiguador y la masa. Fuente: `COMP`.
+> Analogía que se da en clase (según la carpeta de otro año): **resorte = inductancia · amortiguador = resistencia · masa = capacitancia**. Las opciones b y c tienen cruzados el amortiguador y la masa. Fuente: `COMP`.
 
 ---
 
@@ -1019,7 +1019,7 @@ Del encabezado del final Tema 14 (32 preguntas): *"para aprobar este examen debe
 
 ### Bloque PI — Marcas, patentes y derecho de autor
 
-> Tres de estas cuatro ya estaban en el banco del 1er parcial (J1, J2, J3). Se repiten acá completas porque el tema está anunciado para este parcial; la de marcas es nueva.
+> Tres de estas cuatro ya estaban en el banco del 1er parcial (J1, J2, J3). Se repiten acá completas porque el tema está en el temario de este parcial; la de marcas es nueva.
 >
 > **2026** (`P26-16` y `P26-17`, pregunta 27), con otros distractores: 53° y 57° en vez de 65° y 50°.
 
@@ -1054,7 +1054,7 @@ Del encabezado del final Tema 14 (32 preguntas): *"para aprobar este examen debe
 - **(✓ EXAMEN) c. De por vida del autor y 50 años más.**
 - ( ) d. De por vida del autor y 25 años más.
 
-> **Respuesta de Abud: vida + 50**, igual en las tres fuentes. La ley argentina vigente (11.723, con la reforma de 1997) da vida del autor + 70 años; los 50 son el mínimo del Convenio de Berna. Con estas cuatro opciones no hay conflicto: marcar la c. Si alguna vez apareciera "70 años" entre las opciones, ahí sí habría que dudar. Fuentes: `COMP` (dos veces), `FIN14`.
+> **Respuesta de la clave: vida + 50**, igual en las tres fuentes. La ley argentina vigente (11.723, con la reforma de 1997) da vida del autor + 70 años; los 50 son el mínimo del Convenio de Berna. Con estas cuatro opciones no hay conflicto: marcar la c. Si alguna vez apareciera "70 años" entre las opciones, ahí sí habría que dudar. Fuentes: `COMP` (dos veces), `FIN14`.
 
 ---
 
@@ -1068,9 +1068,9 @@ Del encabezado del final Tema 14 (32 preguntas): *"para aprobar este examen debe
 
 ---
 
-### Bloque VA — Comodines: fuera del temario anunciado, pero presentes en parciales recientes
+### Bloque VA — Comodines: fuera del temario, pero presentes en parciales recientes
 
-> Las dos primeras salieron en el 2° parcial 2021 (clave oficial) aunque no son de ninguno de los temas anunciados. Las otras cinco están en el formulario de repaso 2023 y en el modelo ≈2018–19. Son pocas y cortas: conviene saberlas.
+> Las dos primeras salieron en el 2° parcial 2021 (clave oficial) aunque no son de ninguno de los temas del temario. Las otras cinco están en el formulario de repaso 2023 y en el modelo ≈2018–19. Son pocas y cortas: conviene saberlas.
 
 ---
 
@@ -1125,7 +1125,7 @@ Del encabezado del final Tema 14 (32 preguntas): *"para aprobar este examen debe
 - ( ) d. Depende del proyecto de fabricación y el proyecto analítico.
 - ( ) e. Todas son falsas.
 
-> La otra cara de VA4. El "proyecto analítico" de la d no existe en la clasificación de Abud. Fuentes: `COMP` (dos veces), `P13`, `F23`.
+> La otra cara de VA4. El "proyecto analítico" de la d no existe en la clasificación del curso. Fuentes: `COMP` (dos veces), `P13`, `F23`.
 
 ---
 
@@ -1150,7 +1150,7 @@ Del encabezado del final Tema 14 (32 preguntas): *"para aprobar este examen debe
 
 ---
 
-### Bloque VJ — 2° parciales viejos (2013 y ≈2018–19): temas fuera del temario anunciado
+### Bloque VJ — 2° parciales viejos (2013 y ≈2018–19): temas fuera del temario
 
 > **Prioridad baja para este parcial, útil para el final** (que mezcla preguntas de los dos parciales). Las respuestas son las resaltadas por alumnos en `COMP`; las fotos `P13` aportan las opciones completas. Donde la fuente solo trae la respuesta, se indica.
 
@@ -1599,7 +1599,7 @@ Cepillado, limado y amortajado: herramienta de un solo filo que corta solo en la
 
 En todos los bloques entra la fuerza (o la cupla) y sale el desplazamiento (o el ángulo): por eso la constante del componente siempre queda **dividiendo**.
 
-Analogía mecánico-eléctrica de Abud: resorte = inductancia · amortiguador = resistencia · masa = capacitancia.
+Analogía mecánico-eléctrica del curso: resorte = inductancia · amortiguador = resistencia · masa = capacitancia.
 
 ### Bloques EM, TE y PI
 

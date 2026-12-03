@@ -1,6 +1,6 @@
 r"""Figuras de la práctica a medida para el 2do parcial de Física I.
 
-Ocho ejercicios, dos por tema del examen anunciado (cuatro ejercicios):
+Ocho ejercicios, dos por tema (cuatro temas del 2do parcial):
 choque con resorte (1, 2), dinámica del cuerpo rígido (3, 4), movimiento
 oscilatorio armónico (5, 6) e hidrostática (7, 8).
 

@@ -2,7 +2,7 @@
 
 ## Estado
 
-Docente: Abud. Dos parciales multiple choice de 30 preguntas (el 2° de 2026 tuvo 40), con tope de errores: el 2° parcial 2026 se aprobaba con 24 correctas y como máximo 3 mal; las no respondidas valen 0. El final es del mismo tipo y mezcla preguntas de ambos. Abud repite preguntas textuales de un año a otro, y en un mismo día reparte el mismo examen con distinto número de tema: por eso se trabaja con bancos de preguntas.
+Docente: Abud. Dos parciales multiple choice de 30 preguntas (el 2° de 2026 tuvo 40), con tope de errores: el 2° parcial 2026 se aprobaba con 24 correctas y como máximo 3 mal; las no respondidas valen 0. El final es del mismo tipo y mezcla preguntas de ambos. Las preguntas se repiten textuales de un año a otro, y en un mismo día el examen es el mismo con distinto número de tema: por eso se trabaja con bancos de preguntas.
 
 | Carpeta | Contenido |
 |---|---|

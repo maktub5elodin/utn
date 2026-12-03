@@ -9,7 +9,7 @@
 Se partió de tres fuentes, en este orden de prioridad:
 
 1. **Fotos reales del pizarrón** (`ejercicio_13_1.jpeg`, `ejercicio_13_2.jpeg`) — la resolución del Ing. Alaniz, con los círculos de incisos (1a,1b,1c,2a,2b,3) marcados a mano en `ejercicio_13_2.jpeg`.
-2. **Resolución de Francisco Sticotti** (`ejercicio_13_0.jpeg`) — mismo esqueleto, con las 3 correcciones ya incorporadas (contador único en TM/300, ramas F que también informan, "Error de tipeo" para cargo inválido).
+2. **Resolución de otro alumno** (`ejercicio_13_0.jpeg`) — mismo esqueleto, con las 3 correcciones ya incorporadas (contador único en TM/300, ramas F que también informan, "Error de tipeo" para cargo inválido).
 3. `candidatos_parcial_chapin.md` y `diagramacion_estructurada.html` — que documentan por qué esa es la versión a reproducir.
 
 **La técnica finalmente usada para dibujar la cascada de cargos no fue la de "columnas paralelas" que planeaba la primera versión de esta guía.** Al armarlo en LibreCAD terminó saliendo el símbolo de selección Chapin clásico — un **trapecio con vértice** (el rectángulo se angosta hacia un punto, con la condición arriba y las ramas Verdadero/Falso saliendo de las esquinas inferiores) — y esos trapecios se anidan igual que en las fotos, pero mediante esta forma en vez de columnas rectas con divisores verticales. Ver §4.3.
@@ -175,7 +175,7 @@ Las cuatro líneas horizontales cortas en capa `GEOMETRIA` — (95.625,176)-(115
 
 ### 4.4 Por qué terminó siendo así
 
-El trapecio con vértice es la forma estándar de la selección Chapin/Nassi-Shneiderman (la misma que usan el profesor y Francisco en las fotos si se las mira con atención) — no una simplificación. Al construirlo en LibreCAD con líneas y no con el bloque predefinido de un software de diagramación, salió natural resolverlo como "rectángulo + 2 diagonales + 1 vertical" en cascada, que es exactamente este patrón. El punto más angosto de todo el diagrama termina siendo la franja `TM/300`/Error (h=2mm), consistente con que ahí conviven 2 niveles de anidamiento (cargo→edad) en el tramo más a la derecha, con menos ancho disponible que en la rama IM/100.
+El trapecio con vértice es la forma estándar de la selección Chapin/Nassi-Shneiderman (la misma que usan las dos resoluciones de las fotos si se las mira con atención) — no una simplificación. Al construirlo en LibreCAD con líneas y no con el bloque predefinido de un software de diagramación, salió natural resolverlo como "rectángulo + 2 diagonales + 1 vertical" en cascada, que es exactamente este patrón. El punto más angosto de todo el diagrama termina siendo la franja `TM/300`/Error (h=2mm), consistente con que ahí conviven 2 niveles de anidamiento (cargo→edad) en el tramo más a la derecha, con menos ancho disponible que en la rama IM/100.
 
 ## 5. Toques de fidelidad al estilo del profesor — qué quedó y qué no
 
@@ -189,4 +189,4 @@ Repasando contra lo que preveía la versión anterior de esta guía (basada en `
 
 ## Fuentes
 
-`candidatos_parcial_chapin.md`, `diagramacion_estructurada.html`, fotos del pizarrón (`ejercicio_13_1.jpeg`, `ejercicio_13_2.jpeg`), resolución de Francisco Sticotti (`ejercicio_13_0.jpeg`), enunciado (`consignas.jpeg`), y la geometría real del `parcial_1.dxf` final (marco, rótulo y diagrama — coordenadas y textos extraídos directamente del archivo). Cátedra: Fundamentos de Informática, Ing. Aldo J. Alaniz, Dto. Ingeniería Mecánica, UTN FRBA.
+`candidatos_parcial_chapin.md`, `diagramacion_estructurada.html`, fotos del pizarrón (`ejercicio_13_1.jpeg`, `ejercicio_13_2.jpeg`), resolución de otro alumno (`ejercicio_13_0.jpeg`), enunciado (`consignas.jpeg`), y la geometría real del `parcial_1.dxf` final (marco, rótulo y diagrama — coordenadas y textos extraídos directamente del archivo). Cátedra: Fundamentos de Informática, Ing. Aldo J. Alaniz, Dto. Ingeniería Mecánica, UTN FRBA.

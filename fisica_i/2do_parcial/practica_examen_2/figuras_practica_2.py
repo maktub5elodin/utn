@@ -1,7 +1,6 @@
 r"""Figuras de la segunda práctica a medida para el 2do parcial de Física I.
 
-Ocho ejercicios, dos por tema del examen anunciado (cuatro ejercicios), con la
-información nueva de la cátedra: choque plástico contra un bloque apoyado en un
+Ocho ejercicios, dos por tema (cuatro temas del 2do parcial): choque plástico contra un bloque apoyado en un
 resorte (1, 2; el 1 es Vella R1 = integrador 6), rodadura sin resbalar (3, 4;
 integrador 21 y 20), MAS (5, 6) e hidrostática (7, 8; integrador 48 y 49).
 

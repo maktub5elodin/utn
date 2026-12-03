@@ -1,6 +1,6 @@
 # Preguntas sugeridas — Parcial 2 — Ingeniería Mecánica I
 
-> ⚠ **Ninguna de estas preguntas salió de un examen.** Son inventadas para practicar, imitando la forma en que pregunta Abud. El banco de preguntas reales está en [preparacion_parcial_2.md](preparacion_parcial_2.md); no mezclar.
+> ⚠ **Ninguna de estas preguntas salió de un examen.** Son inventadas para practicar, imitando el estilo de los exámenes. El banco de preguntas reales está en [preparacion_parcial_2.md](preparacion_parcial_2.md); no mezclar.
 
 **Cómo están armadas:**
 

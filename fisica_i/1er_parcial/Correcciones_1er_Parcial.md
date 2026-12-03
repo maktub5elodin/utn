@@ -298,7 +298,7 @@ m_1\,a_1 + m_2\,a_2 = 50\ \text{kg} \cdot 1\ \frac{\text{m}}{\text{s}^2} + 20\ \
 $$
 
 > [!NOTE]
-> **Nota sobre la corrección de la docente.** En mi hoja, para el bloque 1, escribió:
+> **Error frecuente.** Calcular el rozamiento del bloque 1 con la normal del piso:
 >
 > $$
 > a_1 = \frac{f_{rd}}{m_1} = \frac{0{,}25\,(500 + 200)\ \text{N}}{50\ \text{kg}} = 3{,}5\ \frac{\text{m}}{\text{s}^2}
@@ -307,10 +307,8 @@ $$
 > Acá se adopta $a_1 = 1\ \text{m/s}^2$, porque ese cálculo no cierra por tres lados:
 >
 > - **La normal.** El rozamiento entre bloques depende de la normal en esa superficie, $N_1 = 200$ N, que soporta solo los 20 kg de arriba. Los 700 N son $N_2$, la normal con el piso, donde no hay rozamiento.
-> - **Acción y reacción.** Si el bloque 1 recibiera 175 N de rozamiento, el bloque 2 recibiría otros 175 N en sentido contrario. Entonces $a_2 = (200\ \text{N} - 175\ \text{N}) / 20\ \text{kg} = 1{,}25\ \text{m/s}^2$, y no los $7{,}5\ \text{m/s}^2$ que dio por correctos.
+> - **Acción y reacción.** Si el bloque 1 recibiera 175 N de rozamiento, el bloque 2 recibiría otros 175 N en sentido contrario. Entonces $a_2 = (200\ \text{N} - 175\ \text{N}) / 20\ \text{kg} = 1{,}25\ \text{m/s}^2$, y no $7{,}5\ \text{m/s}^2$.
 > - **El sistema completo.** Con $a_1 = 3{,}5$ y $a_2 = 7{,}5\ \text{m/s}^2$ resulta $m_1 a_1 + m_2 a_2 = 175\ \text{N} + 150\ \text{N} = 325\ \text{N}$, pero la única fuerza horizontal externa es de 200 N.
->
-> Queda para consultar con la docente.
 
 > [!NOTE]
 > **Nota sobre el criterio del inciso b).** Los 100 N no se comparan con $F$, sino con el rozamiento que necesita el bloque 1 para acompañar al bloque 2, $m_1 F / (m_1 + m_2)$. Con $F = 200$ N necesita $142{,}86$ N, más de 100 N: deslizan. Con $F = 120$ N necesita $85{,}71$ N, menos de 100 N: se mueven juntos, aunque $F$ supere los 100 N. El límite está en $F = 140$ N. Comparar $F$ con 100 N directamente solo serviría con el bloque 1 fijo.

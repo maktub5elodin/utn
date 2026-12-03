@@ -2,7 +2,7 @@
 
 **Profesor:** Abud  
 **Fecha del examen:** jueves 2 de julio de 2026  
-**Modalidad:** Multiple choice — las respuestas incorrectas restan puntos; las **no respondidas valen 0** (confirmado por Abud)  
+**Modalidad:** Multiple choice — las respuestas incorrectas restan puntos; las **no respondidas valen 0**  
 **Fuentes:** Examen A (modelo anterior) · Examen B (segundo modelo) · S1021 (tercer modelo)  
 **Estado:** banco consolidado de ~52 preguntas únicas, organizadas temáticamente.
 
@@ -15,7 +15,7 @@
 | `[★×2]` | Pregunta confirmada en **2 fuentes distintas** — alta probabilidad de repetición |
 | `[★×3]` | Pregunta confirmada en **3 fuentes distintas** — máxima prioridad de estudio |
 | `[★×3 — ⚠ RESPUESTAS PARCIALMENTE DIFIEREN]` | 3 fuentes, pero una da opción correcta distinta — leer nota |
-| `[⚠ DISCREPANCIA CONCEPTUAL]` | La respuesta de Abud difiere de la definición físico-técnica estricta |
+| `[⚠ DISCREPANCIA CONCEPTUAL]` | La respuesta de la clave difiere de la definición físico-técnica estricta |
 | `[⚠ SIN RESPUESTA CONFIRMADA]` | No hay respuesta marcada en ninguna fuente disponible |
 
 ---
@@ -28,7 +28,7 @@
 Puntaje = (correctas × +1) + (incorrectas × −P) + (no respondidas × 0)
 ```
 
-Donde `P` es la penalidad por respuesta incorrecta. Aunque Abud no especificó el valor exacto, la fórmula estándar en Argentina es `P = 1 / (opciones − 1)`:
+Donde `P` es la penalidad por respuesta incorrecta. Aunque el valor exacto no es público, la fórmula estándar en Argentina es `P = 1 / (opciones − 1)`:
 
 | Nº de opciones por pregunta | Penalidad por error |
 |---|---|
@@ -74,11 +74,11 @@ Nota = puntaje_bruto × (10 / 30)       Para aprobar con 6: puntaje_bruto ≥ 18
 
 ---
 
-> **NOTA sobre el sistema de penalidades de Abud:**
+> **NOTA sobre el sistema de penalidades:**
 >
-> **Confirmado por Abud:** las preguntas no respondidas valen 0 — no restan.
+> Las preguntas no respondidas valen 0 — no restan.
 >
-> **No confirmado:** la penalidad exacta por error. Abud dice tener "su tablita" pero no la divulga. La fórmula `P = 1 / (opciones − 1)` es el estándar argentino con base matemática sólida. Es razonable asumirla, pero el puntaje exacto puede variar.
+> La penalidad exacta por error no es pública. La fórmula `P = 1 / (opciones − 1)` es el estándar argentino con base matemática sólida. Es razonable asumirla, pero el puntaje exacto puede variar.
 
 ---
 
@@ -141,7 +141,7 @@ Nota = puntaje_bruto × (10 / 30)       Para aprobar con 6: puntaje_bruto ≥ 18
 - **(✓) b. Hipótesis → formulaciones matemáticas → obtener soluciones → comprobar las predicciones con hechos conocidos.**
 - ( ) c. Hipótesis → comprobar predicciones → formulaciones matemáticas → obtener soluciones.
 
-> Secuencia de Abud: (1) hipótesis, (2) modelo matemático, (3) resolver, (4) verificar. La verificación siempre al final. Confirmada en Examen A, Examen B y S1021.
+> Secuencia del curso: (1) hipótesis, (2) modelo matemático, (3) resolver, (4) verificar. La verificación siempre al final. Confirmada en Examen A, Examen B y S1021.
 
 ---
 
@@ -175,9 +175,9 @@ Nota = puntaje_bruto × (10 / 30)       Para aprobar con 6: puntaje_bruto ≥ 18
 > **S1021 → "tensión y alargamiento"** `[CORRECTA]`  
 > **Examen B → "fuerza y alargamiento"** `[CORRECTA]`
 >
-> **Qué significa:** 2 de 3 fuentes confirman "tensión y alargamiento" como respuesta estándar de Abud. El Examen B usó una versión alternativa con opciones de texto diferente ("fuerza" en lugar de "tensión"). Ambas describen el mismo fenómeno desde ángulos distintos: el diagrama `σ-ε` (tensión vs. deformación unitaria) es la versión normalizada; el diagrama `F-δ` (fuerza vs. alargamiento absoluto) es la versión bruta del mismo experimento.
+> **Qué significa:** 2 de 3 fuentes confirman "tensión y alargamiento" como respuesta de la clave. El Examen B usó una versión alternativa con opciones de texto diferente ("fuerza" en lugar de "tensión"). Ambas describen el mismo fenómeno desde ángulos distintos: el diagrama `σ-ε` (tensión vs. deformación unitaria) es la versión normalizada; el diagrama `F-δ` (fuerza vs. alargamiento absoluto) es la versión bruta del mismo experimento.
 >
-> **Estrategia:** la respuesta por defecto de Abud es **"tensión y alargamiento"**. Descartá siempre "fuerza vs. tiempo de rotura" y "alargamiento vs. temperatura" — falsas en cualquier versión. Si aparece solo la opción "fuerza-alargamiento" (sin la de "tensión"), marcala.
+> **Estrategia:** la respuesta por defecto es **"tensión y alargamiento"**. Descartá siempre "fuerza vs. tiempo de rotura" y "alargamiento vs. temperatura" — falsas en cualquier versión. Si aparece solo la opción "fuerza-alargamiento" (sin la de "tensión"), marcala.
 
 Opciones que circulan:
 - ( ) Determinar la relación entre la fuerza y el tiempo de rotura. ← **siempre falsa**
@@ -210,7 +210,7 @@ Opciones que circulan:
   - **(✓) II. B y c son verdaderas.**
   - III. A, b y c son falsas.
 
-> b es inequívocamente correcta: `F_d = c · ẋ`. Abud considera c verdadera interpretando "constantes del medio viscoso" como el coeficiente `c` que depende del fluido. Nota: en rigor, la fuerza de amortiguamiento NO depende de `k` (rigidez del resorte). Pero para el examen de Abud: marcar II. Confirmada en Examen A, Examen B y S1021.
+> b es inequívocamente correcta: `F_d = c · ẋ`. La clave considera c verdadera interpretando "constantes del medio viscoso" como el coeficiente `c` que depende del fluido. Nota: en rigor, la fuerza de amortiguamiento NO depende de `k` (rigidez del resorte). Pero para el examen de Abud: marcar II. Confirmada en Examen A, Examen B y S1021.
 
 ---
 
@@ -277,9 +277,9 @@ Opciones que circulan:
 - ( ) Están contenidas en planos perpendiculares.
 - ( ) Están contenidas en diferentes planos paralelos.
 
-> **Respuesta de Abud: "mismo plano"** — confirmada en Examen A y S1021.
+> **Respuesta de la clave: "mismo plano"** — confirmada en Examen A y S1021.
 >
-> **Discrepancia con la física estricta:** el esfuerzo cortante interno se genera cuando fuerzas actúan en planos paralelos muy próximos (como en una guillotina). Sin embargo, Abud enfoca la pregunta en las **fuerzas externas** que producen el corte (ej. las dos fuerzas sobre un bulón), que sí son coplanares. La respuesta de Abud es consistente y está doblemente confirmada — marcar "mismo plano" sin dudar.
+> **Discrepancia con la física estricta:** el esfuerzo cortante interno se genera cuando fuerzas actúan en planos paralelos muy próximos (como en una guillotina). Sin embargo, la pregunta se enfoca en las **fuerzas externas** que producen el corte (ej. las dos fuerzas sobre un bulón), que sí son coplanares. La respuesta de la clave es consistente y está doblemente confirmada — marcar "mismo plano" sin dudar.
 
 ---
 
@@ -438,9 +438,9 @@ Opciones que circulan:
 - ( ) Obtener una dureza en el núcleo y una superficie dúctil.
 - ( ) Ninguna es correcta.
 
-> **Respuesta de Abud: b)** — confirmada en Examen A y S1021.
+> **Respuesta de la clave: b)** — confirmada en Examen A y S1021.
 >
-> **Discrepancia con la física estricta:** el temple convencional produce martensita en toda la pieza (no solo en la superficie), siendo uniforme si el espesor es pequeño. La respuesta b describe más precisamente el **temple superficial** o lo que ocurre en piezas gruesas. Sin embargo, esta es la respuesta que Abud valida consistentemente. La opción a describe el recocido; la c invierte superficie y núcleo. Marcar b) sin dudar.
+> **Discrepancia con la física estricta:** el temple convencional produce martensita en toda la pieza (no solo en la superficie), siendo uniforme si el espesor es pequeño. La respuesta b describe más precisamente el **temple superficial** o lo que ocurre en piezas gruesas. Sin embargo, esta es la respuesta que la clave da consistentemente. La opción a describe el recocido; la c invierte superficie y núcleo. Marcar b) sin dudar.
 
 ---
 
@@ -505,7 +505,7 @@ Opciones que circulan:
 - ( ) Un completo y detallado estudio del sistema de mantenimiento.
 - **(✓) Un control sistemático del sistema de medición.**
 
-> Definición de Abud para ingeniería de procesos: control sistemático del sistema de medición. Distinto a manufactura (planificación de fabricación) y producción (programación y control).
+> Definición del curso para ingeniería de procesos: control sistemático del sistema de medición. Distinto a manufactura (planificación de fabricación) y producción (programación y control).
 
 ---
 
@@ -620,7 +620,7 @@ Opciones que circulan:
 - ( ) Organizar políticas de mantenimiento.
 - **(✓) Análisis de obsolescencia de las tecnologías actuales.**
 
-> Abud hizo dos preguntas sobre el gerente de tecnología en el mismo examen con respuestas levemente distintas. I4 apunta a la obsolescencia del **departamento** (la unidad organizacional); I5 apunta a la obsolescencia de las **tecnologías** en uso. Ambas son tareas reales del rol — memorizar como par.
+> El examen tiene dos preguntas sobre el gerente de tecnología en el mismo examen con respuestas levemente distintas. I4 apunta a la obsolescencia del **departamento** (la unidad organizacional); I5 apunta a la obsolescencia de las **tecnologías** en uso. Ambas son tareas reales del rol — memorizar como par.
 
 ---
 
@@ -630,7 +630,7 @@ Opciones que circulan:
 - ( ) b. Piezas de máquinas que deben ser ensayadas.
 - **(✓) c. Sólo información económica financiera de la tecnología a adoptar.**
 
-> Respuesta según el modelo de examen de Abud. Nota: en la literatura general, el "paquete tecnológico" incluye información técnica (manuales, planos, know-how). La respuesta de Abud puede corresponder a una definición específica usada en clase. Verificar con apuntes de clase si hay duda.
+> Respuesta según el modelo de examen. Nota: en la literatura general, el "paquete tecnológico" incluye información técnica (manuales, planos, know-how). La respuesta puede corresponder a una definición específica del curso. Verificar con apuntes de clase si hay duda.
 
 ---
 
@@ -656,7 +656,7 @@ Opciones que circulan:
 - **(✓) Por vida del autor y 50 años más.**
 - ( ) Por vida del autor y 25 años más.
 
-> En Argentina (Ley 11.723), los derechos de autor protegen la obra durante toda la vida del autor y un período adicional. Usar el valor que Abud enseñó: vida + 50 años.
+> En Argentina (Ley 11.723), los derechos de autor protegen la obra durante toda la vida del autor y un período adicional. Usar el valor del curso: vida + 50 años.
 
 ---
 
@@ -820,7 +820,7 @@ Regla: **Ce**mentación → **C**arbono. **Ni**truración → **Ni**trógeno. **
 | **Ing. producción** | Programación y control de los procesos de fabricación |
 | **Ing. mantenimiento** | Mantenimiento de máquinas de planta |
 | **Ing. proyectos** | Análisis técnico + económico-financiero integrado (no al final) |
-| **Ing. de procesos** | Control sistemático del sistema de medición (def. Abud) |
+| **Ing. de procesos** | Control sistemático del sistema de medición (def. del curso) |
 
 **Intercambiabilidad:** fabricar con tolerancias → montaje directo sin ajuste → bajo costo de reemplazo. Verificación: calibradores límites (pasa/no pasa).
 
@@ -849,7 +849,7 @@ Costo total
 - **3ª generación:** gerentes de negocios deciden qué investigar; la tecnología fluye de centros productivos → centros de consumo.
 - **Planeación tecnológica profunda:** genera posiciones de costos competitivos.
 - **Gerente de tecnología:** analiza obsolescencia departamental y obsolescencia de tecnologías en uso. No hace análisis técnico de productos ni organiza mantenimiento.
-- **Paquete tecnológico (def. Abud):** contiene información económico-financiera de la tecnología a adoptar.
+- **Paquete tecnológico (def. del curso):** contiene información económico-financiera de la tecnología a adoptar.
 
 ---
 
@@ -921,7 +921,7 @@ La patente puede ser vendida, licenciada o explotada directamente por el titular
 | G1 | b — programación y control de fabricación | Ing. producción | ★×2 |
 | G2 | c — planificación de procesos de fabricación | Ing. manufactura | ★×2 |
 | G3 | b — conjuntamente con el proyecto técnico | Análisis econ. integrado | ★×2 |
-| G4 | c — control sistemático del sistema de medición | Ing. de procesos (def. Abud) | |
+| G4 | c — control sistemático del sistema de medición | Ing. de procesos (def. del curso) | |
 | G5 | b — bajo costo | Intercambiabilidad → reemplazo económico | |
 | G6 | III — b y c verdaderas | Tolerancias + calibradores límites | |
 | **Bloque H** | | | |
@@ -934,7 +934,7 @@ La patente puede ser vendida, licenciada o explotada directamente por el titular
 | I3 | a — costos competitivos | Planeación tecnológica profunda | |
 | I4 | c — obsolescencia del departamento | Gerente de tecnología | |
 | I5 | c — obsolescencia de tecnologías actuales | Gerente de tecnología (variante) | |
-| I6 | c — información económico-financiera | Paquete tecnológico (def. Abud) | |
+| I6 | c — información económico-financiera | Paquete tecnológico (def. del curso) | |
 | **Bloque J** | | | |
 | J1 | c — 20 años, no renovable | Patente | |
 | J2 | c — vida del autor + 50 años | Derecho de autor | |

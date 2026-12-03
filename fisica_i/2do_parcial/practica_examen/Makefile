@@ -1,5 +1,5 @@
 # Práctica a medida para el 2do parcial de Física I: ocho ejercicios nuevos, dos
-# por tema del examen anunciado (choque con resorte, rígido, MAS, hidrostática).
+# por tema del 2do parcial (choque con resorte, rígido, MAS, hidrostática).
 # Reglas comunes en pipeline_pdf/comun.mk: make | make figuras | make clean
 
 DOC        := Practica_2do_Parcial

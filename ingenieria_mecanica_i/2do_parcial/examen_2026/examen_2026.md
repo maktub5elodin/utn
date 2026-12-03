@@ -2,7 +2,7 @@
 
 **Profesor:** Abud  
 **Fecha:** 12/nov/2026, en dos temas: **16 y 17**  
-**Para qué sirve:** preparar el recuperatorio. Abud repite exámenes; no suele armar uno nuevo.  
+**Para qué sirve:** preparar el recuperatorio.  
 **Origen:** Tema 16 transcripto de fotos (preguntas 1 a 35; de la 35 no se veían las opciones y de la 36 a la 40 no había fotos) · Tema 17 transcripto del escaneo completo (`fuentes/examen_2026_tema_17_escaneo.pdf`, 11 páginas, sin marcas de alumnos).  
 **Banco de referencia:** [preparacion_parcial_2.md](../preparacion_parcial_2.md) (102 preguntas reales de años anteriores; las de 2026 ya están incorporadas con códigos propios).
 
@@ -241,7 +241,7 @@ La columna T16 queda vacía en 36–40 solo porque no hubo fotos de esas pregunt
 - ( ) b. La herramienta gira en un plano perpendicular al desplazamiento de la pieza.
 - ( ) c. La herramienta está fija y la pieza gira en un plano paralelo.
 
-> En la fresadora vertical el husillo es vertical: la fresa gira en un **plano horizontal**, y la mesa lleva la pieza también en un plano horizontal, así que los dos son paralelos. Es el fresado frontal de MH4 (oficial: eje de giro **perpendicular** al plano de avance, o sea plano de giro **paralelo**). La b es la fresadora horizontal (fresa de eje horizontal, que gira en un plano vertical). **Ojo:** Abud ya dio una clave contraintuitiva en fresado (MH3: "a) y b) son correctas"); por eso la confianza es media. La c es falsa seguro: en toda fresadora gira la herramienta.
+> En la fresadora vertical el husillo es vertical: la fresa gira en un **plano horizontal**, y la mesa lleva la pieza también en un plano horizontal, así que los dos son paralelos. Es el fresado frontal de MH4 (oficial: eje de giro **perpendicular** al plano de avance, o sea plano de giro **paralelo**). La b es la fresadora horizontal (fresa de eje horizontal, que gira en un plano vertical). **Ojo:** ya hubo una clave contraintuitiva en fresado (MH3: "a) y b) son correctas"); por eso la confianza es media. La c es falsa seguro: en toda fresadora gira la herramienta.
 
 ---
 
@@ -296,7 +296,7 @@ La columna T16 queda vacía en 36–40 solo porque no hubo fotos de esas pregunt
 >
 > La duda razonable es la c: sin el "NO", también es una afirmación verdadera (el molde de arena es "molde perdido": se rompe para sacar la pieza). Lo que la descarta es el final del enunciado, *"se corresponde con la **pieza terminada**"*. La fragilidad es una característica de la pieza; que el molde no se pueda volver a usar es un resultado del proceso, pero habla del **molde**. La b sigue siendo falsa: la pieza fundida necesita desbarbado, limpieza y muchas veces mecanizado.
 >
-> Sin clave oficial, la respuesta es deducida. La lección vale para todo el examen: **Abud invierte el sentido del enunciado entre versiones**, así que antes de marcar hay que leer si pide la verdadera o la falsa.
+> Sin clave oficial, la respuesta es deducida. La lección vale para todo el examen: **entre versiones se invierte el sentido del enunciado**, así que antes de marcar hay que leer si pide la verdadera o la falsa.
 
 ---
 
@@ -502,7 +502,7 @@ Combinaciones:
 > | "Cabezas: lugar donde van montados los órganos de transmisión (engranajes, poleas, etc.)" | 38 a — "La zona donde se montan los órganos de transmisión (ruedas dentadas, poleas, etc.)" |
 > | "Cuellos o brazos: son las zonas intermedias que vinculan las anteriores" | 37 c — distractor: "La zona que media entre los soportes y la parte central" |
 >
-> Lo más probable es que el apunte web y Abud copien un mismo texto de elementos de máquinas. Ese apunte no trae la 39 ni la 40, ni la distinción entre "gran" y "pequeña magnitud" de la 35.
+> Lo más probable es que el apunte web y el examen copien un mismo texto de elementos de máquinas. Ese apunte no trae la 39 ni la 40, ni la distinción entre "gran" y "pequeña magnitud" de la 35.
 
 ---
 
@@ -596,7 +596,7 @@ No hay cambios de orden de preguntas ni de opciones, ni de redacción ni de sent
 | Preguntas 36 a 40 | Escaneo del T17, páginas 10 y 11 |
 | ¿La 18 lleva "NO"? | **No.** En el T17 el enunciado es idéntico al de la foto del T16, sin "NO" (página 5) |
 
-Para el recuperatorio, esto quiere decir que Abud reparte el mismo examen con distinto número de tema. Si repite, lo más probable es que vuelvan estas 40 preguntas.
+Es decir, los dos temas fueron el mismo examen con distinto número de tema.
 
 <!-- salto-pagina -->
 
@@ -654,7 +654,7 @@ Se compararon las 40 preguntas de 2026 contra las 102 preguntas reales que tení
 
 ### Al revés: qué parte del banco salió
 
-Salieron **21 de las 102** preguntas del banco (21 %); contando solo las 62 del temario anunciado, 21 de 62 (34 %).
+Salieron **21 de las 102** preguntas del banco (21 %); contando solo las 62 del temario, 21 de 62 (34 %).
 
 | Bloque del banco | Preguntas | Salieron en 2026 |
 |---|---|---|
@@ -681,12 +681,12 @@ Salieron **21 de las 102** preguntas del banco (21 %); contando solo las 62 del 
 
 ### Bloques VJ y VA
 
-**No salió ninguna.** Las 40 preguntas son del temario anunciado, y tampoco hubo de propiedad intelectual (PI), aunque estaba en el temario.
+**No salió ninguna.** Las 40 preguntas son del temario, y tampoco hubo de propiedad intelectual (PI), aunque estaba en el temario.
 
 ### Conclusión para el recuperatorio
 
-1. **Primero, estas 40.** Los dos temas fueron el mismo examen; si Abud repite, es este.
-2. **Del banco viejo, repasar MH, SV y roscas (EM1 a EM5) completos:** salieron 17 de esas 31 preguntas, casi todas textuales. En CA y RO, el banco sirve como teoría de base: salieron pocas (4 de 27), y en rotacional Abud prefirió espejos de las oficiales (cambia la magnitud por la que pregunta), así que importa más entender $L = I\,\omega$, $T = I\,\alpha$ y $P = I\,\omega\,\alpha$ que memorizar enunciados.
+1. **Primero, estas 40.** Los dos temas fueron el mismo examen.
+2. **Del banco viejo, repasar MH, SV y roscas (EM1 a EM5) completos:** salieron 17 de esas 31 preguntas, casi todas textuales. En CA y RO, el banco sirve como teoría de base: salieron pocas (4 de 27), y en rotacional salieron espejos de las oficiales (cambia la magnitud por la que pregunta), así que importa más entender $L = I\,\omega$, $T = I\,\alpha$ y $P = I\,\omega\,\alpha$ que memorizar enunciados.
 3. **VJ, VA y PI pueden quedar para el final:** no apareció ninguna.
 4. **Lo nuevo pesa casi la mitad:** engranajes y árboles son 12 de 40 y no estaban en ninguna fuente vieja. Ahí conviene leer, además, el [apunte web de árboles y ejes](https://calculosmaquinasyelementos.blogspot.com/p/manuales_22.html), del que salieron casi textuales la 36, la 37 y la 38.
 

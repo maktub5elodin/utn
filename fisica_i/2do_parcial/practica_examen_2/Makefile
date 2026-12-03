@@ -1,6 +1,6 @@
 # Segunda práctica a medida para el 2do parcial de Física I: ocho ejercicios,
-# dos por tema, con la información nueva de la cátedra (integrador 20, 21, 48 y
-# 49, y el choque contra un bloque apoyado en un resorte).
+# dos por tema, centrada en el integrador 20, 21, 48 y 49, y el choque contra
+# un bloque apoyado en un resorte.
 # Reglas comunes en pipeline_pdf/comun.mk: make | make figuras | make clean
 
 DOC        := Practica_2do_Parcial_v2

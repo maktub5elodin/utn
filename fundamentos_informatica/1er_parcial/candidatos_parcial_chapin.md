@@ -1,6 +1,6 @@
-# Candidatos para el TP/parcial — Fundamentos de Informática (Ing. Alaniz)
+# Problemas 12 a 16 de la guía — Fundamentos de Informática (Ing. Alaniz)
 
-> Transcripción de los problemas 12 a 16 de la guía, marcados por el profesor como de dificultad aceptable para el parcial, más un análisis de cuál conviene preparar primero y por qué.
+> Transcripción de los problemas 12 a 16 de la guía, más un análisis de cuál conviene practicar primero y por qué.
 
 ---
 
@@ -36,9 +36,9 @@ El algoritmo debe informar, por cada referencia, cosas distintas:
 
 **Estructura implícita:** lectura centinela + filtrado por cargo (comparación de texto) combinado con rangos de edad y sexo — tres bloques de criterios distintos corriendo en paralelo dentro del mismo bucle.
 
-> ⚠️ **El profesor ya resolvió este problema en el pizarrón** (ver sección siguiente). Esto lo saca de la lista de "riesgosos" y lo pone como uno de los candidatos más probables — si ya lo armó en clase con este nivel de detalle, es una señal fuerte de que es justamente el tipo de ejercicio que quiere ver resuelto en el parcial.
+> Este problema se resolvió en clase, en el pizarrón (ver sección siguiente).
 
-### Resolución del profesor (transcripta del pizarrón)
+### Resolución vista en clase (transcripta del pizarrón)
 
 ```
 contIM/100 <- 0 ; contA/200 <- 0 ; contTM/300 <- 0
@@ -105,9 +105,9 @@ Los umbrales `>= 3` y `>= 2` no son arbitrarios: son exactamente los cupos que p
 - Las ramas `F` de los niveles internos (sexo, edad, condición) quedan vacías — si el postulante no cumple algún filtro, simplemente no incrementa el contador de "cumple" y el flujo sigue de largo.
 - **Detalle de nombres a tener en cuenta:** en la inicialización y en el cuerpo del bucle usa `contIM/100`, `contA/200`, `contTM/300`; en algún punto de los `Informar` finales se lo ve escribir `contgralIM/100` / `contgralA/200` en vez de repetir el mismo nombre — es casi seguro el mismo lapsus de "cambiar de nombre a mitad de camino" que ya vimos con `tmin`/`mmin` en el problema de temperatura.
 
-### Complemento: resolución de un compañero (Francisco Sticotti)
+### Complemento: resolución de otro alumno
 
-Un compañero resolvió el mismo problema 13 con letra mucho más legible, siguiendo el mismo esqueleto que el profesor (misma cascada de tres niveles, misma selección anidada por criterio, mismos umbrales `>=3` y `>=2`). No cambia la estructura, pero **aclara tres puntos que en la foto del pizarrón habían quedado ambiguos o incompletos:**
+Otro alumno resolvió el mismo problema 13 con letra mucho más legible, siguiendo el mismo esqueleto que el profesor (misma cascada de tres niveles, misma selección anidada por criterio, mismos umbrales `>=3` y `>=2`). No cambia la estructura, pero **aclara tres puntos que en la foto del pizarrón habían quedado ambiguos o incompletos:**
 
 1. **TM/300 lleva un solo contador, no dos.** El enunciado solo pide "cuántos postulantes en condiciones se presentaron" (un único número) — no hace falta un contador de "presentados en general" para esa referencia, solo el que suma cuando se cumple el rango de edad.
 2. **Las ramas `F` de los `Si` de umbral también informan.** "¿Se cubren los cargos?" es una pregunta de sí/no — así que conviene informar el resultado negativo también (`"No se cubren los cargos solicitados de IM/100"`), no dejar la rama F vacía como en la transcripción original del pizarrón.
@@ -209,17 +209,17 @@ El algoritmo debe informar:
 
 ---
 
-## ¿Cuál conviene preparar como candidato principal?
+## ¿Por cuál conviene empezar?
 
-**El problema 13 es EL candidato — ya no hay que adivinar nada.** Con las últimas dos fotos, la resolución del profesor quedó completa de punta a punta: desde la inicialización, pasando por la cascada de clasificación por cargo, hasta los seis `Informar`/`Si` finales — y él mismo marcó con círculos numerados (1a, 1b, 1c, 2a, 2b, 3) qué línea del diagrama contesta cada inciso exacto del enunciado. Preparar este ejercicio ya no es "aplicar el estilo que él prefiere" — es directamente reproducir la solución que mostró en clase, con los nombres de variable, los umbrales (`>=3`, `>=2`) y el orden que él mismo usó.
+**El problema 13 es el más completo para practicar.** La resolución vista en clase está entera: desde la inicialización, pasando por la cascada de clasificación por cargo, hasta los seis `Informar`/`Si` finales, con círculos numerados (1a, 1b, 1c, 2a, 2b, 3) que indican qué línea del diagrama contesta cada inciso del enunciado. Sirve de modelo para la notación, los nombres de variable, los umbrales (`>=3`, `>=2`) y el orden.
 
 Prioridad de estudio:
 
-1. **Problema 13** — memorizar y poder reproducir esta resolución completa es la apuesta más segura de toda la guía.
-2. **Problema 15 (lluvias)** — como plan B: cubre el otro patrón fuerte que sabemos que él enseña (agrupamiento + acumuladores + seguimiento de un extremo, visto en el ejemplo de temperatura), por si el parcial pide algo estructuralmente distinto al 13.
+1. **Problema 13** — poder reproducir esta resolución completa cubre la estructura más rica de la guía.
+2. **Problema 15 (lluvias)** — cubre el otro patrón fuerte visto en clase (agrupamiento + acumuladores + seguimiento de un extremo, como en el ejemplo de temperatura), estructuralmente distinto al 13.
 3. **Problema 16 (supermercado)** — as bajo la manga si el tiempo apremia: incorpora la cascada `Si/Sino-Si` de 4 ramas, la misma lógica que el 13 pero sin los niveles anidados de sexo/edad/condición.
 4. **Problema 12** — buena práctica adicional aplicando la misma cascada de rangos mutuamente excluyentes.
-5. **Problema 14** — el único que sigue sin evidencia de cómo lo resolvería el profesor (correlación entre dos tipos de registro); dejarlo para el final si sobra tiempo.
+5. **Problema 14** — el único sin una resolución de referencia (correlación entre dos tipos de registro); dejarlo para el final si sobra tiempo.
 
 ---
 

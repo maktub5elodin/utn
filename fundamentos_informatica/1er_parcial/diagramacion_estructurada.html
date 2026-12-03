@@ -374,7 +374,7 @@
   <!-- ============ 03 GUÍA ============ -->
   <section id="guia">
     <h2><span class="num">03</span>Los problemas de la guía</h2>
-    <p class="section-intro">Estos son los cinco ejercicios que el profesor marcó como de dificultad aceptable para el parcial — todos con lectura centinela y cada uno con una estructura de fondo distinta.</p>
+    <p class="section-intro">Estos son los problemas 12 a 16 de la guía — todos con lectura centinela y cada uno con una estructura de fondo distinta.</p>
 
     <table class="problems">
       <thead>
@@ -415,8 +415,8 @@
     <h2><span class="num">04</span>El ejemplo modelo — Problema 13</h2>
 
     <div class="golden">
-      <span class="eyebrow"><span class="dot"></span>por qué este es el ejercicio a memorizar</span>
-      <p>El profesor resolvió este problema de punta a punta en el pizarrón — inicialización, cascada de clasificación, y los seis <code>Informar</code>/<code>Si</code> finales — y marcó con círculos numerados (1a, 1b, 1c, 2a, 2b, 3) exactamente qué línea del diagrama contesta cada inciso del enunciado. No hay que adivinar su criterio acá: preparar este ejercicio es reproducir la solución que él mismo mostró como válida.</p>
+      <span class="eyebrow"><span class="dot"></span>por qué este es el ejemplo modelo</span>
+      <p>Este problema se resolvió de punta a punta en clase, en el pizarrón — inicialización, cascada de clasificación, y los seis <code>Informar</code>/<code>Si</code> finales — con círculos numerados (1a, 1b, 1c, 2a, 2b, 3) que indican qué línea del diagrama contesta cada inciso del enunciado.</p>
     </div>
 
     <p>La estructura general: se inicializan los contadores, se lee un postulante, y mientras no llegue el registro centinela, se clasifica cada uno según su cargo. Solo puede pertenecer a un cargo a la vez, así que la clasificación es una cascada <code>Si/Sino-Si</code> — no selecciones en paralelo.</p>
@@ -449,7 +449,7 @@
         <rect x="20" y="238" width="660" height="34" rx="6" fill="var(--red-soft)" stroke="var(--red)" stroke-width="1"/>
         <text x="36" y="260" font-size="12.5" fill="var(--red)">no corresponde a ninguna referencia → Informar "Error de tipeo"</text>
       </svg>
-      <figcaption>Representación simplificada de la cascada como escalera. En el diagrama real, cada "Sino" contiene <em>anidada</em> la selección siguiente completa, tal como se ve en la Figura B para el detalle interno. El manejo del cargo inválido (en rojo) es un aporte de la resolución de un compañero — no está en la foto original del pizarrón, pero es una interpretación razonable del enunciado.</figcaption>
+      <figcaption>Representación simplificada de la cascada como escalera. En el diagrama real, cada "Sino" contiene <em>anidada</em> la selección siguiente completa, tal como se ve en la Figura B para el detalle interno. El manejo del cargo inválido (en rojo) es un aporte de la resolución de otro alumno — no está en la foto original del pizarrón, pero es una interpretación razonable del enunciado.</figcaption>
     </figure>
 
     <h3>El detalle interno de una rama (ejemplo IM/100)</h3>
@@ -528,7 +528,7 @@
       </tbody>
     </table>
 
-    <div class="note"><strong>de dónde sale esta versión</strong>Es la fusión de lo que el profesor mostró en el pizarrón con tres ajustes que aclaró la resolución de un compañero (Francisco Sticotti): un solo contador para TM/300, la rama F también informa, y el cargo inválido se informa como error de tipeo en vez de descartarse en silencio.</div>
+    <div class="note"><strong>de dónde sale esta versión</strong>Es la fusión de lo que el profesor mostró en el pizarrón con tres ajustes que aclaró la resolución de otro alumno: un solo contador para TM/300, la rama F también informa, y el cargo inválido se informa como error de tipeo en vez de descartarse en silencio.</div>
     <div class="note"><strong>simplificación</strong>El punto 2a pide "hombres y mujeres" por separado, pero ambas resoluciones usan un solo contador total. Conviene seguir eso, no la letra literal del enunciado.</div>
 
     <h3>Pseudocódigo completo</h3>
@@ -812,7 +812,7 @@ Informar "Los aspirantes en condiciones para TM/300 son:", CONTATM</pre>
   <!-- ============ 06 ESTILO ============ -->
   <section id="estilo">
     <h2><span class="num">06</span>Cómo piensa el profesor</h2>
-    <p class="section-intro">Patrones que se repiten en todas sus resoluciones de pizarrón — vale la pena replicarlos aunque el ejercicio del parcial termine siendo otro.</p>
+    <p class="section-intro">Patrones que se repiten en todas sus resoluciones de pizarrón — vale la pena replicarlos en cualquier ejercicio.</p>
     <ul class="style-notes">
       <li><span class="k">bucle</span><span><code>For</code> cuando el enunciado da un rango fijo (<code>Para hora=0 hasta 23</code>); <code>Mientras</code> con centinela cuando dice "hasta ingresar un registro cuyo valor es X" — que es el caso de casi toda la guía.</span></li>
       <li><span class="k">inicialización</span><span>Todos los acumuladores y contadores en una sola línea, antes del bucle, separados por comas.</span></li>
@@ -828,26 +828,26 @@ Informar "Los aspirantes en condiciones para TM/300 son:", CONTATM</pre>
   <!-- ============ 07 PLAN ============ -->
   <section id="plan">
     <h2><span class="num">07</span>Plan de estudio</h2>
-    <p class="section-intro">Orden de prioridad para las horas que quedan antes del parcial.</p>
+    <p class="section-intro">Orden sugerido para practicar.</p>
     <ol class="plan">
       <li>
         <span class="rank">13</span>
         <div>
-          <h4>Memorizar y poder reproducir esta resolución completa</h4>
-          <p>Es la apuesta más segura de toda la guía: ya no es "aplicar su estilo", es reproducir lo que él mismo dibujó, con los mismos nombres y los mismos umbrales.</p>
+          <h4>Poder reproducir esta resolución completa</h4>
+          <p>Es la estructura más rica de la guía y tiene una resolución completa de referencia, con nombres y umbrales.</p>
         </div>
       </li>
       <li>
         <span class="rank">15</span>
         <div>
-          <h4>Plan B — lluvias</h4>
+          <h4>Lluvias</h4>
           <p>Cubre el otro patrón fuerte de la cátedra: agrupamiento + acumuladores + seguimiento de un extremo, visto en el ejemplo de temperatura máxima/mínima.</p>
         </div>
       </li>
       <li>
         <span class="rank">16</span>
         <div>
-          <h4>As bajo la manga si el tiempo apremia</h4>
+          <h4>Supermercado</h4>
           <p>Misma cascada <code>Si/Sino-Si</code> que el 13, pero en 4 ramas y sin los niveles anidados de sexo/edad/condición — mucho más rápido de dibujar.</p>
         </div>
       </li>
@@ -862,7 +862,7 @@ Informar "Los aspirantes en condiciones para TM/300 son:", CONTATM</pre>
         <span class="rank">14</span>
         <div>
           <h4>Dejar para el final</h4>
-          <p>El único sin evidencia de cómo lo resolvería el profesor — requiere correlacionar dos tipos de registro distintos.</p>
+          <p>El único sin una resolución de referencia — requiere correlacionar dos tipos de registro distintos.</p>
         </div>
       </li>
     </ol>

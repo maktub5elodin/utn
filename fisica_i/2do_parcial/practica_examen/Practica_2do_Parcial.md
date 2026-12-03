@@ -1,12 +1,10 @@
 # Práctica a medida para el 2do parcial de Física I
 
-Ocho ejercicios nuevos, **dos por cada tema** del examen anunciado, inspirados en los modelos de `integrador/` y explicados **desde cero**: cada uno empieza con la teoría mínima que hace falta, sigue con la resolución paso a paso y termina con lo que cambia si el parcial trae **el mismo planteo con otros datos**.
+Ocho ejercicios nuevos, **dos por cada uno de los cuatro temas** del 2do parcial, inspirados en los modelos de `integrador/` y explicados **desde cero**: cada uno empieza con la teoría mínima que hace falta, sigue con la resolución paso a paso y termina con lo que cambia si el parcial trae **el mismo planteo con otros datos**.
 
-**Lo que se sabe del examen** (información de la cátedra): **cuatro ejercicios**, no cinco.
-
-| Tema del examen | Qué se espera | Ejercicios de esta práctica | Modelos del integrador en que se inspiran |
+| Tema | Qué se practica | Ejercicios de esta práctica | Modelos del integrador en que se inspiran |
 |---|---|---|---|
-| Choque con resorte | cuánto se comprime el resorte; **no** lo que pasa cuando el resorte vuelve a su largo natural | 1, 2 | 6 (Vella R1, tomado dos veces), 7, 9, 10 |
+| Choque con resorte | choque y compresión máxima del resorte | 1, 2 | 6 (Vella R1, tomado dos veces), 7, 9, 10 |
 | Dinámica del cuerpo rígido | $\tau_z = I\,\gamma_z$, rodadura, control por energía | 3, 4 | 12, 17, 22, 25, 26 |
 | Movimiento oscilatorio armónico (MAS) | período, amplitud, ecuación horaria, energía, resorte vertical | 5, 6 | 34–42 |
 | Fluidos: **hidrostática** | presión, Arquímedes, flotación | 7, 8 | 44–50 |
@@ -170,7 +168,7 @@ $$
 > **Respuesta:** a) $v_A = 3$ m/s; b) los dos a 1 m/s hacia la derecha; c) $x_{\max} = 10$ cm.
 
 > [!NOTE]
-> Lo que sigue **no** lo pide el examen (según la cátedra), pero ayuda a entender: el resorte se estira de vuelta y devuelve los 6 J. Al separarse, $v_A' = -1$ m/s (A rebota) y $v_B' = 2$ m/s: el conjunto se comporta como un choque **elástico**, porque el resorte ideal no pierde energía.
+> Lo que sigue va más allá de la máxima compresión, pero ayuda a entender: el resorte se estira de vuelta y devuelve los 6 J. Al separarse, $v_A' = -1$ m/s (A rebota) y $v_B' = 2$ m/s: el conjunto se comporta como un choque **elástico**, porque el resorte ideal no pierde energía.
 
 ### Si cambian los datos
 

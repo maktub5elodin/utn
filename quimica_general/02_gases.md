@@ -20,7 +20,7 @@ Para un ingeniero mecánico, los gases aparecen en:
 
 ## Propiedades generales de los gases
 
-### ★ Clasificación por atomicidad — tema marcado por la profesora
+### ★ Clasificación por atomicidad
 
 Distinguir si un gas es monoatómico, diatómico o poliatómico es fundamental para calcular su masa molar correctamente a partir de la fórmula.
 
