@@ -1,0 +1,10 @@
+# Variables propias de este documento. La configuración común de pandoc está
+# en pipeline_pdf/base.yaml (ver pipeline_pdf/comun.mk).
+
+variables:
+  title-meta: "Ingeniería y Sociedad — resumen de los textos"
+  subtitle: "Ingeniería y Sociedad — los siete textos del 1er parcial y el libro de Arocena del 2do: qué es cada uno y sus ideas clave"
+  date: "7 de diciembre de 2026"
+
+# Índice corto: un renglón por texto.
+toc-depth: 1
